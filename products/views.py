@@ -69,7 +69,6 @@ class Pandi(APIView):
         """
         Return a list of all users.
         """
-
         usernames = [
             {"id": 2, "name": "ss"},
             {"id": 3, "name": "ss"},
