@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+
+<h1> Cart Items</h1>
+
+    {% for cart in carts %}
+    <h1>id{{cart.id}}</h1>
+    <div style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+            <span style="font-size: 12px; color: #888; text-transform: uppercase;">{{cart.name}}</span>
+            <h3 style="margin: 8px 0; font-size: 18px; color: #333;">{{cart.category}}</h3>
+            <p style="margin: 5px 0; font-size: 16px; font-weight: bold; color: #000;">Price: ${{cart.price}}</p>
+            <small style="color: #aaa;">ID: 1</small>
+        </div>
+
+        
+
+    {% endfor %}
+
+
+{% endblock %} 
